@@ -1,10 +1,9 @@
-We use a centralised store for the app with [Redux](https://redux.js.org/). You can find here all informations about how we use is into the application.
+We use a centralised store for the app with [Redux](https://redux.js.org/). You can find here all informations about how we use is into the application.  
+We are using [Redux-thunk](https://github.com/reduxjs/redux-thunk) to handle asynchronous functions into actions. 
 
 # Context
 
-The store is located at [src/store](https://github.com/coach-marketplace/app/tree/staging/src/store) and is split into different modules base on domains.  
-  
-We are using [Redux-thunk](https://github.com/reduxjs/redux-thunk) to handle asynchronous functions into actions.  
+The store is located at [src/store](https://github.com/coach-marketplace/app/tree/staging/src/store) and is split into different modules base on domains. 
 
 ## Folder structure
 
